@@ -1,7 +1,4 @@
-# Quo Documentation
-Here you can find documentation for the quo game library
-
-## Example
+# Example Program
 ```c
 #define QUO_IMPL
 #include <quo.h>
