@@ -17,17 +17,17 @@ Quo can provide a window and OpenGL context on both Windows and X11-based Linux 
 
 ## Functions
 
-### `void quo_init_window(quo_Window* window, int w, int h, quo_bool resizable)`
+#### `void quo_init_window(quo_Window* window, int w, int h, quo_bool resizable)`
 Open a new platform window. Takes a pointer to the window to create.
 
-### `void quo_set_window_title(quo_Window* window, const char* title)`
+#### `void quo_set_window_title(quo_Window* window, const char* title)`
 Set the title/caption of a window.
 
-### `void quo_update_window(quo_Window* window)`
+#### `void quo_update_window(quo_Window* window)`
 Called at the end of a frame to swap the window buffers and flush out events
 
-### `void quo_update_window_events(quo_Window* window)`
+#### `void quo_update_window_events(quo_Window* window)`
 Called at the beginning of a frame to poll for new events
 
-### `void quo_free_window(quo_Window* window)`
+#### `void quo_free_window(quo_Window* window)`
 Destroy a window
