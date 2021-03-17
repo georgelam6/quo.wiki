@@ -1,3 +1,6 @@
+# Documentation
+Doxygen documentation is here: https://georgelam6.github.io/quo/
+
 # Example Program
 ```c
 #define QUO_IMPL
